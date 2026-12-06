@@ -16,9 +16,9 @@ jobs:
         with:
           python-version: '3.11'
       - run: pip install beautifulsoup4
-     - run: |
-    ls -laQ
-    python *fetch_pools.py*
+      - run: |
+          ls -laQ
+          python *fetch_pools.py*
       - run: |
           git config user.name "github-actions"
           git config user.email "github-actions@github.com"
